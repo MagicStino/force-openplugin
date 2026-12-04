@@ -1,7 +1,63 @@
 {
-  "generated": "2026-12-03T07:44:29+00:00",
-  "indexed": 391,
+  "generated": "2026-12-04T08:01:10+00:00",
+  "indexed": 400,
   "candidates": [
+    {
+      "repo": "ManiDeiz/Hub",
+      "name": "Hub",
+      "summary": "Free plugin manager for the standalone Akai MPC: install and update every Mani Deïz MPC plugin right from the MPC, over Wi-Fi (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/Hub",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "ManiDeiz/amp-rig",
+      "name": "amp-rig",
+      "summary": "Free guitar and bass amp plugin for the standalone Akai MPC: 9 amps, 7 cabinets, 3 mics, delays and a granular cloud (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/amp-rig",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "ManiDeiz/rooms",
+      "name": "rooms",
+      "summary": "Free room reverb plugin for the standalone Akai MPC: 15 physically simulated studio rooms and echo chambers, 3 virtual mic pairs (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/rooms",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "ManiDeiz/deluxe-eq",
+      "name": "deluxe-eq",
+      "summary": "Free 7-band touch EQ plugin for the standalone Akai MPC: drag the dots on the curve, 7 filter types, up to 48 dB/oct (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/deluxe-eq",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "ManiDeiz/mpc-master",
+      "name": "mpc-master",
+      "summary": "Free mastering plugin for the standalone Akai MPC: compressor, punch, tape, 12-bit resampler, stereo, tone and limiter on one screen (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/mpc-master",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "ManiDeiz/eps1995",
+      "name": "eps1995",
+      "summary": "Free 90s sampler reverb plugin for the standalone Akai MPC: dense, grainy 16-bit reverb, Hall, Room, Plate, Ambience (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/eps1995",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "ManiDeiz/colourism",
+      "name": "colourism",
+      "summary": "Free multi-effect plugin for the standalone Akai MPC: drive, tape echo, phaser, reverb, glitch… 20 modes on one touch screen (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/colourism",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "ManiDeiz/wax-digger",
+      "name": "wax-digger",
+      "summary": "Free record digging plugin for the standalone Akai MPC: dig, listen and sample records right on the MPC (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/wax-digger",
+      "status": "discovered; not installable"
+    },
     {
       "repo": "yoanbernabeu/DubStemMix",
       "name": "DubStemMix",
@@ -33,6 +89,46 @@
     {
       "stage": "manifest",
       "repo": "ForcezZ/FORCE-Remote-Browser",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/Hub",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/amp-rig",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/colourism",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/deluxe-eq",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/eps1995",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/mpc-master",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/rooms",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/wax-digger",
       "error": "HTTP Error 404: Not Found"
     },
     {
