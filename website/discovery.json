@@ -1,68 +1,103 @@
 {
-  "generated": "2026-12-05T07:59:01+00:00",
-  "indexed": 404,
+  "generated": "2026-12-05T20:39:46+00:00",
+  "indexed": 405,
   "candidates": [
     {
-      "repo": "ManiDeiz/Hub",
-      "name": "Hub",
-      "summary": "Free plugin manager for the standalone Akai MPC: install and update every Mani Deïz MPC plugin right from the MPC, over Wi-Fi (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/Hub",
+      "repo": "GreasyCratez/HyperNova",
+      "name": "HyperNova",
+      "summary": "Analogue-modelling polysynth for Akai MPC standalone; loads factory sounds from your own EPROM images. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/HyperNova",
       "status": "discovered; not installable"
     },
     {
-      "repo": "ManiDeiz/amp-rig",
-      "name": "amp-rig",
-      "summary": "Free guitar and bass amp plugin for the standalone Akai MPC: 9 amps, 7 cabinets, 3 mics, delays and a granular cloud (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/amp-rig",
+      "repo": "GreasyCratez/GenLoss",
+      "name": "GenLoss",
+      "summary": "Tape machine effect for Akai MPC standalone: wow, flutter, saturation, tape failures. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/GenLoss",
       "status": "discovered; not installable"
     },
     {
-      "repo": "ManiDeiz/rooms",
-      "name": "rooms",
-      "summary": "Free room reverb plugin for the standalone Akai MPC: 15 physically simulated studio rooms and echo chambers, 3 virtual mic pairs (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/rooms",
+      "repo": "GreasyCratez/Bathhouse",
+      "name": "Bathhouse",
+      "summary": "Pitch-shifting bucket-brigade delay for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/Bathhouse",
       "status": "discovered; not installable"
     },
     {
-      "repo": "ManiDeiz/deluxe-eq",
-      "name": "deluxe-eq",
-      "summary": "Free 7-band touch EQ plugin for the standalone Akai MPC: drag the dots on the curve, 7 filter types, up to 48 dB/oct (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/deluxe-eq",
+      "repo": "GreasyCratez/Grit",
+      "name": "Grit",
+      "summary": "Discoloration sampler instrument for Akai MPC standalone, with the Grit In recording insert. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/Grit",
       "status": "discovered; not installable"
     },
     {
-      "repo": "ManiDeiz/mpc-master",
-      "name": "mpc-master",
-      "summary": "Free mastering plugin for the standalone Akai MPC: compressor, punch, tape, 12-bit resampler, stereo, tone and limiter on one screen (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/mpc-master",
+      "repo": "GreasyCratez/FoundAndLost",
+      "name": "FoundAndLost",
+      "summary": "Two-channel multi-effect for Akai MPC standalone: twelve modes, series or parallel, circuit-bent page. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/FoundAndLost",
       "status": "discovered; not installable"
     },
     {
-      "repo": "ManiDeiz/eps1995",
-      "name": "eps1995",
-      "summary": "Free 90s sampler reverb plugin for the standalone Akai MPC: dense, grainy 16-bit reverb, Hall, Room, Plate, Ambience (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/eps1995",
+      "repo": "GreasyCratez/ChipCore",
+      "name": "ChipCore",
+      "summary": "Chiptune instrument for Akai MPC standalone: console-style sound chips, tracker and keygen pages. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/ChipCore",
       "status": "discovered; not installable"
     },
     {
-      "repo": "ManiDeiz/colourism",
-      "name": "colourism",
-      "summary": "Free multi-effect plugin for the standalone Akai MPC: drive, tape echo, phaser, reverb, glitch… 20 modes on one touch screen (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/colourism",
+      "repo": "GreasyCratez/DualBank",
+      "name": "DualBank",
+      "summary": "Dual analog-style filter bank for Akai MPC standalone, with a sidechain send companion. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/DualBank",
       "status": "discovered; not installable"
     },
     {
-      "repo": "ManiDeiz/wax-digger",
-      "name": "wax-digger",
-      "summary": "Free record digging plugin for the standalone Akai MPC: dig, listen and sample records right on the MPC (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/wax-digger",
+      "repo": "GreasyCratez/Revolver",
+      "name": "Revolver",
+      "summary": "Four-voice analog/digital hybrid polysynth for Akai MPC standalone, with a 4 x 16 step sequencer. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/Revolver",
       "status": "discovered; not installable"
     },
     {
-      "repo": "yoanbernabeu/DubStemMix",
-      "name": "DubStemMix",
-      "summary": "Dub mixing console for the Akai MIDImix — mix stems live with sends, dub throws, tape delay and spring reverb. A macOS app, or a plugin for the Akai MPC.",
-      "url": "https://github.com/yoanbernabeu/DubStemMix",
+      "repo": "GreasyCratez/OldHabits",
+      "name": "OldHabits",
+      "summary": "Echo with a 3 minute always-recording tape memory for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/OldHabits",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/RainDropletz",
+      "name": "RainDropletz",
+      "summary": "Pitch-shifting delay and reverb for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/RainDropletz",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/Strain",
+      "name": "Strain",
+      "summary": "Paulstretch-style spectral time-stretch sample instrument for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/Strain",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/DownBad",
+      "name": "DownBad",
+      "summary": "Wet channel plus micro-looper multi-effect for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/DownBad",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/Vinylz",
+      "name": "Vinylz",
+      "summary": "Bucket-brigade vibrato and chorus for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/Vinylz",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/MurmurFX",
+      "name": "MurmurFX",
+      "summary": "Granular effect for Akai MPC standalone: freeze, clouds, tempo sync. VST2, MPC OS 3.10.1+.",
+      "url": "https://github.com/GreasyCratez/MurmurFX",
       "status": "discovered; not installable"
     },
     {
@@ -93,42 +128,72 @@
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/Hub",
+      "repo": "GreasyCratez/Bathhouse",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/amp-rig",
+      "repo": "GreasyCratez/ChipCore",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/colourism",
+      "repo": "GreasyCratez/DownBad",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/deluxe-eq",
+      "repo": "GreasyCratez/DualBank",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/eps1995",
+      "repo": "GreasyCratez/FoundAndLost",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/mpc-master",
+      "repo": "GreasyCratez/GenLoss",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/rooms",
+      "repo": "GreasyCratez/Grit",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/wax-digger",
+      "repo": "GreasyCratez/HyperNova",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/MurmurFX",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/OldHabits",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/RainDropletz",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/Revolver",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/Strain",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/Vinylz",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -139,11 +204,6 @@
     {
       "stage": "manifest",
       "repo": "smarbos/forceKitMaker",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "stage": "manifest",
-      "repo": "yoanbernabeu/DubStemMix",
       "error": "HTTP Error 404: Not Found"
     }
   ],
