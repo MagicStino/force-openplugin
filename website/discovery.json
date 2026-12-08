@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-07T08:29:46+00:00",
-  "indexed": 451,
+  "generated": "2026-12-08T02:15:40+00:00",
+  "indexed": 467,
   "candidates": [
+    {
+      "repo": "mpcplugins/mpc-starter-kit",
+      "name": "mpc-starter-kit",
+      "summary": "MPC Starter Kit by The Disk King: set up plugins on your Akai MPC in two minutes. One download: MPC Plugins Manager, Expansion Manager, Plugin Scanner.",
+      "url": "https://github.com/mpcplugins/mpc-starter-kit",
+      "status": "discovered; not installable"
+    },
     {
       "repo": "ForcezZ/FORCE-Remote-Browser",
       "name": "FORCE-Remote-Browser",
@@ -31,6 +38,11 @@
     {
       "stage": "manifest",
       "repo": "WorldLinkStudio/mpcsample",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "mpcplugins/mpc-starter-kit",
       "error": "HTTP Error 404: Not Found"
     },
     {
