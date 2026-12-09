@@ -1,14 +1,7 @@
 {
-  "generated": "2026-12-08T18:43:05+00:00",
-  "indexed": 467,
+  "generated": "2026-12-09T11:38:42+00:00",
+  "indexed": 473,
   "candidates": [
-    {
-      "repo": "GreasyCratez/Springz",
-      "name": "Springz",
-      "summary": "Physically modelled spring reverb: eight tanks, dwell and tone, shake to crash the springs, modulation, and a circuit-bent page of spring abuse.",
-      "url": "https://github.com/GreasyCratez/Springz",
-      "status": "discovered; not installable"
-    },
     {
       "repo": "mpcplugins/mpc-starter-kit",
       "name": "mpc-starter-kit",
@@ -40,11 +33,6 @@
     {
       "stage": "manifest",
       "repo": "ForcezZ/FORCE-Remote-Browser",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "stage": "manifest",
-      "repo": "GreasyCratez/Springz",
       "error": "HTTP Error 404: Not Found"
     },
     {
