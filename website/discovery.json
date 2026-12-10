@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-09T11:38:42+00:00",
-  "indexed": 473,
+  "generated": "2026-12-10T03:17:10+00:00",
+  "indexed": 488,
   "candidates": [
+    {
+      "repo": "ManiDeiz/Hub",
+      "name": "Hub",
+      "summary": "Free plugin manager for the standalone Akai MPC: install and update every Mani Deïz MPC plugin right from the MPC, over Wi-Fi (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/Hub",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "ManiDeiz/wax-digger",
+      "name": "wax-digger",
+      "summary": "Free record digging plugin for the standalone Akai MPC: dig, listen and sample records right on the MPC (MPC OS 3.10.1+)",
+      "url": "https://github.com/ManiDeiz/wax-digger",
+      "status": "discovered; not installable"
+    },
     {
       "repo": "mpcplugins/mpc-starter-kit",
       "name": "mpc-starter-kit",
@@ -33,6 +47,16 @@
     {
       "stage": "manifest",
       "repo": "ForcezZ/FORCE-Remote-Browser",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/Hub",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "ManiDeiz/wax-digger",
       "error": "HTTP Error 404: Not Found"
     },
     {
