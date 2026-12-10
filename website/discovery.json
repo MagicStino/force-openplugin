@@ -1,26 +1,61 @@
 {
-  "generated": "2026-12-10T03:17:10+00:00",
-  "indexed": 488,
+  "generated": "2026-12-10T23:01:42+00:00",
+  "indexed": 490,
   "candidates": [
     {
-      "repo": "ManiDeiz/Hub",
-      "name": "Hub",
-      "summary": "Free plugin manager for the standalone Akai MPC: install and update every Mani Deïz MPC plugin right from the MPC, over Wi-Fi (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/Hub",
+      "repo": "GreasyCratez/Tralalaz",
+      "name": "Tralalaz",
+      "summary": "An arpeggiator made of pitch shifts that steps what you play through a scale in time.",
+      "url": "https://github.com/GreasyCratez/Tralalaz",
       "status": "discovered; not installable"
     },
     {
-      "repo": "ManiDeiz/wax-digger",
-      "name": "wax-digger",
-      "summary": "Free record digging plugin for the standalone Akai MPC: dig, listen and sample records right on the MPC (MPC OS 3.10.1+)",
-      "url": "https://github.com/ManiDeiz/wax-digger",
+      "repo": "GreasyCratez/Scrubz",
+      "name": "Scrubz",
+      "summary": "A creative compressor, from gentle glue to sputtering sag, with swells and a dynamic EQ.",
+      "url": "https://github.com/GreasyCratez/Scrubz",
       "status": "discovered; not installable"
     },
     {
-      "repo": "mpcplugins/mpc-starter-kit",
-      "name": "mpc-starter-kit",
-      "summary": "MPC Starter Kit by The Disk King: set up plugins on your Akai MPC in two minutes. One download: MPC Plugins Manager, Expansion Manager, Plugin Scanner.",
-      "url": "https://github.com/mpcplugins/mpc-starter-kit",
+      "repo": "GreasyCratez/Hybridz",
+      "name": "Hybridz",
+      "summary": "A polyphonic tracking synth effect: play into it and it plays your notes back on its own voices.",
+      "url": "https://github.com/GreasyCratez/Hybridz",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/Squashz",
+      "name": "Squashz",
+      "summary": "A squash compressor with an opto mode, parallel blend and a sidechain high-pass.",
+      "url": "https://github.com/GreasyCratez/Squashz",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/Goldz",
+      "name": "Goldz",
+      "summary": "A transparent gold-pedal overdrive: the clean path fades out as germanium drive comes in.",
+      "url": "https://github.com/GreasyCratez/Goldz",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/Choruz",
+      "name": "Choruz",
+      "summary": "A chorus, ensemble and flanger that follows how you play, with a patch bay that steers it.",
+      "url": "https://github.com/GreasyCratez/Choruz",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/Linez",
+      "name": "Linez",
+      "summary": "Telephone line effect and feedback synth: line filters, phase jitter, frequency shift, distortion, noise, pulses and bends.",
+      "url": "https://github.com/GreasyCratez/Linez",
+      "status": "discovered; not installable"
+    },
+    {
+      "repo": "GreasyCratez/QuadDreamz",
+      "name": "QuadDreamz",
+      "summary": "Rack multi-effect: EQ, modulation, delay and reverb running at once in seven configurations, with 90 factory programs, ring mod, resonators and a BENT page.",
+      "url": "https://github.com/GreasyCratez/QuadDreamz",
       "status": "discovered; not installable"
     },
     {
@@ -51,22 +86,47 @@
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/Hub",
+      "repo": "GreasyCratez/Choruz",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "stage": "manifest",
-      "repo": "ManiDeiz/wax-digger",
+      "repo": "GreasyCratez/Goldz",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/Hybridz",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/Linez",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/QuadDreamz",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/Scrubz",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/Squashz",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "stage": "manifest",
+      "repo": "GreasyCratez/Tralalaz",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "stage": "manifest",
       "repo": "WorldLinkStudio/mpcsample",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "stage": "manifest",
-      "repo": "mpcplugins/mpc-starter-kit",
       "error": "HTTP Error 404: Not Found"
     },
     {
